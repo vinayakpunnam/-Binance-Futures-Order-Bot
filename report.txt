@@ -1,0 +1,15 @@
+
+Binance Futures Order Bot - Report
+
+This is a short placeholder report. Replace this with full explanation, architecture diagrams,
+screenshots of test runs, API call examples, and security considerations.
+
+Sections to include:
+1. Introduction
+2. Design and Architecture
+3. Core Orders Implementation (Market, Limit)
+4. Advanced Orders (OCO approach, TWAP design)
+5. Validation & Logging
+6. Testing & Results (include screenshots)
+7. Security & API key handling
+8. Conclusion and Future Work
